@@ -1,0 +1,26 @@
+# Vivado build artifacts
+.Xil/
+*.jou
+*.log
+*.str
+*.bit
+*.bin
+
+# Keep output directory but ignore contents
+output/*
+!output/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Temporary
+*.tmp
+*.bak
